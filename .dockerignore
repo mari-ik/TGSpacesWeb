@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!server.py
+!bot.py
+!static_files.py
+!web/
+!web/**

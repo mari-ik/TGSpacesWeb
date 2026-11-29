@@ -1,0 +1,186 @@
+.page.hub-context > .hub-header-friendly .hub-header-body {
+  padding: 18px;
+}
+.hub-space-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+.hub-space-communication,
+.hub-space-utilities {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.hub-space-contact {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 52px;
+  padding: 9px 12px;
+  border-radius: 22px;
+  color: #fff;
+  background: var(--accent-strong);
+}
+.hub-space-contact > .icon {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+.hub-space-contact > span {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+  text-align: left;
+}
+.hub-space-contact strong {
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+.hub-space-contact small {
+  font-size: 12px;
+  line-height: 1.35;
+  opacity: .88;
+}
+.hub-space-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--navigation-glass-background);
+  backdrop-filter: var(--navigation-glass-filter);
+  -webkit-backdrop-filter: var(--navigation-glass-filter);
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+.hub-space-control > .icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.hub-space-subscription {
+  flex: 1;
+}
+.hub-space-subscription.is-primary {
+  background: var(--accent-strong);
+  color: #fff;
+}
+.hub-space-subscription.is-subscribed {
+  color: var(--accent);
+}
+.hub-space-subscription.is-subscribed > .icon:last-child {
+  width: 15px;
+  height: 15px;
+}
+.hub-space-share {
+  width: 44px;
+  flex: 0 0 44px;
+  padding: 10px;
+}
+.hub-space-actions:is(.is-owner, .has-one-contact) {
+  flex-direction: row;
+  align-items: center;
+}
+.hub-space-actions:is(.is-owner, .has-one-contact) > .hub-space-communication {
+  flex: 1;
+}
+.hub-space-actions:is(.is-owner, .has-one-contact) > .hub-space-utilities {
+  align-self: center;
+  flex-shrink: 0;
+}
+@media (max-width: 360px) {
+  .hub-space-contact {
+    gap: 6px;
+    padding-inline: 9px;
+  }
+  .hub-space-contact strong {
+    font-size: 15px;
+  }
+  .hub-space-contact small {
+    font-size: 11px;
+  }
+}
+
+.page.hub-context .hub-header-friendly .hub-identity {
+  gap: 12px;
+}
+.page.hub-context .hub-header-friendly .hub-identity p {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.page.hub-context .hub-identity-meta {
+  margin-top: 8px;
+  padding-top: 0;
+  gap: 4px 8px;
+  font-size: 12px;
+}
+@container space-identity (max-width: 400px) {
+  .page.hub-context .hub-header-friendly .hub-identity > :is(.space-logo, .badge-icon) {
+    width: 96px;
+    min-height: 96px;
+  }
+  .page.hub-context .hub-header-friendly .hub-identity h1 {
+    font-size: 24px;
+    line-height: 1.18;
+  }
+}
+@container space-identity (max-width: 310px) {
+  .page.hub-context .hub-header-friendly .hub-identity > :is(.space-logo, .badge-icon) {
+    width: 80px;
+    min-height: 80px;
+  }
+  .page.hub-context .hub-header-friendly .hub-identity h1 {
+    font-size: 21px;
+  }
+}
+
+.hub-space-actions.has-one-contact:not(.is-owner) {
+  gap: 8px;
+}
+.hub-space-actions.has-one-contact:not(.is-owner) .hub-space-contact {
+  min-height: 52px;
+  padding-inline: 9px;
+}
+.hub-space-actions.has-one-contact:not(.is-owner) .hub-space-contact > .icon {
+  display: none;
+}
+.hub-space-actions.has-one-contact:not(.is-owner) .hub-space-utilities {
+  gap: 8px;
+}
+.hub-space-actions.has-one-contact:not(.is-owner) .hub-space-subscription {
+  gap: 5px;
+  padding-inline: 9px;
+  font-size: 12px;
+}
+@media (max-width: 360px) {
+  .hub-space-actions.has-one-contact:not(.is-owner) .hub-space-subscription {
+    max-width: 92px;
+    font-size: 11px;
+  }
+  .hub-space-actions.has-one-contact:not(.is-owner) .hub-space-subscription > .icon:first-child {
+    display: none;
+  }
+  .hub-space-actions.has-one-contact:not(.is-owner) .hub-space-utilities {
+    gap: 6px;
+  }
+  .hub-space-actions.has-one-contact:not(.is-owner) .hub-space-share {
+    width: 40px;
+    min-width: 40px;
+    flex-basis: 40px;
+  }
+}

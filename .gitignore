@@ -1,0 +1,14 @@
+secrets/
+data/
+artifacts/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.sqlite*
+
+compose.production.yaml
+ops/

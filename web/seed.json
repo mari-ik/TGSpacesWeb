@@ -1,0 +1,1685 @@
+{
+  "profile": {
+    "id": "lina",
+    "name": "Лина Орлова",
+    "username": "lina_orlova",
+    "bio": "Дизайн · путешествия · книги\nТехнологии, чай и длинные ночи ✨",
+    "about": "Люблю создавать удобные и красивые цифровые продукты, исследовать новые места и делиться находками. Верю в баланс между работой, развитием и отдыхом.",
+    "city": "Санкт-Петербург",
+    "occupation": "Продуктовый дизайнер",
+    "interests": "Путешествия, дизайн, книги, технологии, фотография, бег",
+    "website": "https://example.com",
+    "avatar": "assets/avatar-lina.jpg",
+    "cover": "assets/cover.jpg",
+    "openToWork": true,
+    "skills": [
+      "UX/UI",
+      "Продуктовый дизайн",
+      "Figma",
+      "Исследования",
+      "UX-аналитика"
+    ],
+    "experience": [
+      {
+        "title": "Ведущий продуктовый дизайнер",
+        "company": "Astra Tech",
+        "period": "С марта 2023"
+      },
+      {
+        "title": "Продуктовый дизайнер",
+        "company": "Vector Apps",
+        "period": "Февраль 2021 — февраль 2023"
+      },
+      {
+        "title": "UX/UI-дизайнер",
+        "company": "Light Studio",
+        "period": "Июнь 2019 — январь 2021"
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "lina-mountains",
+      "author": "lina",
+      "text": "Ещё немного кадров из поездки. Это место точно в списке «вернуться» 🏔️",
+      "time": "3 дня назад",
+      "images": [
+        "assets/lake.jpg",
+        "assets/cabin.jpg",
+        "assets/forest.jpg"
+      ],
+      "likes": 256,
+      "liked": false,
+      "comments": [
+        {
+          "name": "Артём",
+          "text": "Вот это тишина. Уже хочется собирать рюкзак!"
+        }
+      ],
+      "views": "4,8K",
+      "roleId": "personal"
+    },
+    {
+      "id": "lina-design",
+      "author": "lina",
+      "text": "Самые интересные идеи обычно приходят, когда закрываешь все вкладки и берёшь обычный блокнот. Оставлю это здесь как маленькое напоминание себе.",
+      "time": "5 дней назад",
+      "images": [
+        "assets/workspace.jpg"
+      ],
+      "likes": 84,
+      "liked": false,
+      "comments": [],
+      "views": "1,2K",
+      "roleId": "personal"
+    },
+    {
+      "id": "artem-trip",
+      "author": "artem",
+      "text": "Вернулся из короткого путешествия по Карелии. Невероятные пейзажи, тишина и полная перезагрузка. Делюсь несколькими кадрами 📸",
+      "time": "Вчера в 20:14",
+      "images": [
+        "assets/lake.jpg",
+        "assets/cabin.jpg",
+        "assets/forest.jpg"
+      ],
+      "likes": 378,
+      "liked": false,
+      "comments": [
+        {
+          "name": "Лина",
+          "text": "Очень красиво. Где находится этот домик?"
+        }
+      ],
+      "views": "6,2K",
+      "roleId": "personal"
+    },
+    {
+      "id": "artem-tools",
+      "author": "artem",
+      "text": "Собрал подборку полезных сервисов для дизайнеров: от поиска референсов до работы с цветом. Оставил ссылку в своём канале — будет полезно и новичкам, и профи. 👇",
+      "time": "4 дня назад",
+      "images": [
+        "assets/workspace.jpg"
+      ],
+      "likes": 125,
+      "liked": false,
+      "comments": [],
+      "views": "2,1K",
+      "roleId": "personal"
+    },
+    {
+      "id": "role-post-astra",
+      "author": "lina",
+      "roleId": "astra",
+      "text": "Проверили новый онбординг на пяти интервью. Убрали два лишних шага — теперь путь до первого результата стал заметно короче.",
+      "time": "Сегодня",
+      "images": [
+        "assets/workspace.jpg"
+      ],
+      "likes": 18,
+      "liked": false,
+      "comments": [],
+      "views": "128"
+    },
+    {
+      "id": "role-post-north",
+      "author": "lina",
+      "roleId": "north",
+      "text": "Новая концепция для North: больше воздуха, ясная типографика и фокус на работе команды. Собираем обратную связь.",
+      "time": "Сегодня",
+      "images": [
+        "assets/workspace.jpg"
+      ],
+      "likes": 18,
+      "liked": false,
+      "comments": [],
+      "views": "128"
+    },
+    {
+      "id": "role-post-creator",
+      "author": "lina",
+      "roleId": "creator",
+      "text": "Маленькая история о большом путешествии. На этой неделе — места, где хочется замедлиться.",
+      "time": "Сегодня",
+      "images": [
+        "assets/forest.jpg",
+        "assets/cabin.jpg"
+      ],
+      "likes": 18,
+      "liked": false,
+      "comments": [],
+      "views": "128"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-ideas",
+      "title": "Идеи для пространства",
+      "text": "Сохранить ощущение знакомого Telegram.\nДать каждому проекту собственный характер.\nОставить больше места самому содержанию.",
+      "updated": "Сегодня",
+      "collectionId": "ideas",
+      "roleId": "personal"
+    },
+    {
+      "id": "note-books",
+      "title": "На книжной полке",
+      "text": "Дон Норман — Дизайн привычных вещей\nСтив Круг — Не заставляйте меня думать",
+      "updated": "Вчера",
+      "collectionId": "books",
+      "roleId": "personal"
+    },
+    {
+      "id": "role-note-astra",
+      "roleId": "astra",
+      "title": "Демо продукта · план",
+      "text": "Собрать материалы.\nОбсудить с командой.\nПодготовить следующий шаг.",
+      "updated": "Сегодня",
+      "collectionId": ""
+    },
+    {
+      "id": "role-note-north",
+      "roleId": "north",
+      "title": "Комментарии к концепции",
+      "text": "Собрать материалы.\nОбсудить с командой.\nПодготовить следующий шаг.",
+      "updated": "Сегодня",
+      "collectionId": ""
+    },
+    {
+      "id": "role-note-creator",
+      "roleId": "creator",
+      "title": "Идеи для следующего выпуска",
+      "text": "Собрать материалы.\nОбсудить с командой.\nПодготовить следующий шаг.",
+      "updated": "Сегодня",
+      "collectionId": ""
+    }
+  ],
+  "spaces": [
+    {
+      "id": "design",
+      "name": "Центр идей",
+      "description": "Обмен опытом, ресурсы и поддержка",
+      "icon": "layers",
+      "color": "purple",
+      "visibility": "public",
+      "members": "3,1K",
+      "role": "Участник",
+      "chats": [
+        {
+          "id": "design-general",
+          "name": "Общий чат",
+          "text": "Обсуждаем идеи и делимся находками"
+        },
+        {
+          "id": "design-feedback",
+          "name": "Разборы работ",
+          "text": "Взгляд со стороны на ваши проекты"
+        }
+      ],
+      "roleId": "personal",
+      "membership": "member"
+    },
+    {
+      "id": "travel",
+      "name": "Путешествия",
+      "description": "Маршруты, места и немного приключений",
+      "icon": "compass",
+      "color": "blue",
+      "visibility": "public",
+      "members": "128",
+      "role": "Координатор",
+      "chats": [
+        {
+          "id": "travel-planning",
+          "name": "Планирование",
+          "text": "Следующая остановка — Карелия"
+        },
+        {
+          "id": "travel-places",
+          "name": "Красивые места",
+          "text": "Сохраняем то, куда хочется вернуться"
+        },
+        {
+          "id": "travel-general",
+          "name": "Общее обсуждение",
+          "text": ""
+        },
+        {
+          "id": "travel-logistics",
+          "name": "Логистика",
+          "text": ""
+        },
+        {
+          "id": "travel-altai",
+          "name": "Алтай · поездка",
+          "text": ""
+        }
+      ],
+      "roleId": "personal",
+      "membership": "admin"
+    },
+    {
+      "id": "personal",
+      "name": "Личные проекты",
+      "description": "Мои пет-проекты и эксперименты",
+      "icon": "box",
+      "color": "pink",
+      "visibility": "private",
+      "members": "1",
+      "role": "Владелец",
+      "chats": [
+        {
+          "id": "personal-notes",
+          "name": "Идеи",
+          "text": "Маленькие шаги к большим вещам"
+        }
+      ],
+      "roleId": "personal",
+      "membership": "owner"
+    },
+    {
+      "id": "astra-team",
+      "name": "Astra · Продукт",
+      "description": "Команда продукта, исследования и релизы",
+      "icon": "briefcase",
+      "color": "blue",
+      "visibility": "private",
+      "members": "24",
+      "role": "Ведущий дизайнер",
+      "roleId": "astra",
+      "chats": [
+        {
+          "id": "astra-product",
+          "name": "Продуктовая команда",
+          "text": "Встречаемся на демо в 15:00"
+        },
+        {
+          "id": "astra-research",
+          "name": "UX-исследования",
+          "text": "Готовы результаты интервью"
+        }
+      ],
+      "membership": "member"
+    },
+    {
+      "id": "north-team",
+      "name": "North · Проекты",
+      "description": "Клиентские проекты студии",
+      "icon": "layers",
+      "color": "pink",
+      "visibility": "private",
+      "members": "8",
+      "role": "Консультант",
+      "roleId": "north",
+      "chats": [
+        {
+          "id": "north-project",
+          "name": "Редизайн North",
+          "text": "Обратная связь по концепции"
+        }
+      ],
+      "membership": "member"
+    },
+    {
+      "id": "creator-blog",
+      "name": "Дизайн и продукты",
+      "description": "Мой канал и творческая команда",
+      "icon": "send",
+      "color": "purple",
+      "visibility": "public",
+      "members": "12,4K",
+      "role": "Автор",
+      "roleId": "creator",
+      "chats": [
+        {
+          "id": "creator-editorial",
+          "name": "Редакция",
+          "text": "Собираем выпуск на пятницу"
+        },
+        {
+          "id": "creator-channel",
+          "name": "Дизайн и продукты",
+          "text": "Новая подборка инструментов"
+        }
+      ],
+      "membership": "owner"
+    },
+    {
+      "id": "creator-studio",
+      "name": "Творческая мастерская",
+      "description": "Эскизы, идеи и совместные проекты",
+      "roleId": "creator",
+      "role": "Автор",
+      "membership": "owner",
+      "visibility": "public",
+      "members": "8",
+      "icon": "image",
+      "color": "pink",
+      "addedIn": 4,
+      "chats": [
+        {
+          "id": "creator-sketches",
+          "name": "Эскизы и идеи",
+          "text": "Покажу эскизы вечером"
+        }
+      ]
+    }
+  ],
+  "messages": {
+    "artem": [
+      {
+        "id": "m1",
+        "text": "Привет! Посмотрела твои кадры из Карелии. Очень красиво ✨",
+        "own": true,
+        "time": "10:24"
+      },
+      {
+        "id": "m2",
+        "text": "Привет! Спасибо. Там невероятно спокойно — думаю, тебе бы понравилось.",
+        "own": false,
+        "time": "10:26"
+      },
+      {
+        "id": "m-artem-latest",
+        "text": "Тогда в субботу? Я скину маршрут вечером.",
+        "own": false,
+        "time": "10:42",
+        "sender": "Артём"
+      }
+    ],
+    "design-general": [
+      {
+        "id": "m-design-general",
+        "text": "Ребята, кто уже пробовал новые компоненты?",
+        "own": false,
+        "time": "10:24",
+        "sender": "Мария"
+      }
+    ],
+    "anna": [
+      {
+        "id": "m-anna",
+        "text": "Ты будешь завтра на встрече?",
+        "own": false,
+        "time": "10:35",
+        "sender": "Анна"
+      }
+    ],
+    "sofia": [
+      {
+        "id": "m-sofia",
+        "text": "Посмотри, пожалуйста, сценарий онбординга перед демо.",
+        "own": false,
+        "time": "10:38",
+        "sender": "София"
+      }
+    ],
+    "astra-product": [
+      {
+        "id": "m-astra-product",
+        "text": "Демо в 15:00. Добавила ссылку на прототип в закреп.",
+        "own": false,
+        "time": "10:31",
+        "sender": "София"
+      }
+    ],
+    "ivan": [
+      {
+        "id": "m-ivan",
+        "text": "По второй концепции всё согласовали, можно двигаться дальше.",
+        "own": false,
+        "time": "10:20",
+        "sender": "Иван"
+      }
+    ],
+    "creator-editorial": [
+      {
+        "id": "m-creator-editorial",
+        "text": "Обложки готовы. Какой вариант берём в пятницу?",
+        "own": false,
+        "time": "10:14",
+        "sender": "Ева"
+      }
+    ],
+    "travel-planning": [
+      {
+        "id": "travel-plan-message",
+        "text": "Коллеги, собрала предварительный план поездки на Алтай. Посмотрите, пожалуйста, даты, маршрут и активности.",
+        "own": false,
+        "time": "09:17",
+        "sender": "Анна",
+        "contactId": "anna",
+        "materialId": "travel-plan",
+        "reactions": {
+          "heart": {
+            "count": 6,
+            "selected": false
+          },
+          "fire": {
+            "count": 4,
+            "selected": false
+          }
+        }
+      },
+      {
+        "id": "travel-plan-reply",
+        "text": "Даты ок, по маршруту пару предложений напишу в комментариях.",
+        "own": false,
+        "time": "09:26",
+        "sender": "Артём",
+        "contactId": "artem"
+      },
+      {
+        "id": "travel-plan-kit",
+        "text": "Добавила чек-лист подготовки, чтобы ничего не забыть.",
+        "own": false,
+        "time": "09:41",
+        "sender": "Мария",
+        "contactId": "maria",
+        "materialId": "travel-kit"
+      }
+    ],
+    "max": [
+      {
+        "id": "m-max",
+        "text": "Фотографии уже в папке, забирай ✨",
+        "own": false,
+        "time": "09:56",
+        "sender": "Максим"
+      }
+    ],
+    "astra-research": [
+      {
+        "id": "m-astra-research",
+        "text": "Загрузила записи трёх интервью и короткие выводы.",
+        "own": true,
+        "time": "09:45",
+        "sender": "Лина"
+      }
+    ],
+    "north-project": [
+      {
+        "id": "m-north-project",
+        "text": "Отправил комментарии к главной странице.",
+        "own": false,
+        "time": "09:32",
+        "sender": "Иван"
+      }
+    ],
+    "creator-channel": [
+      {
+        "id": "m-creator-channel",
+        "text": "Пять инструментов, которые освобождают время для идей.",
+        "own": false,
+        "time": "09:18",
+        "sender": ""
+      }
+    ],
+    "design-feedback": [
+      {
+        "id": "m-design-feedback",
+        "text": "Спасибо за разбор! Переделала первый экран.",
+        "own": false,
+        "time": "Вчера",
+        "sender": "Мария"
+      }
+    ],
+    "travel-places": [
+      {
+        "id": "m-travel-places",
+        "text": "Это озеро точно стоит сохранить на следующий маршрут.",
+        "own": false,
+        "time": "Вчера",
+        "sender": "Артём"
+      }
+    ],
+    "personal-notes": [
+      {
+        "id": "m-personal-notes",
+        "text": "Купить билеты и не забыть зарядку для камеры.",
+        "own": false,
+        "time": "Вчера",
+        "sender": "Вы"
+      }
+    ],
+    "travel-general": [
+      {
+        "id": "travel-general-hello",
+        "text": "Кто едет в следующие выходные? Собираем компанию 👀",
+        "own": false,
+        "time": "09:35",
+        "sender": "Анна",
+        "contactId": "anna"
+      }
+    ],
+    "travel-logistics": [
+      {
+        "id": "travel-logistics-hello",
+        "text": "Нашёл удобный трансфер. Посмотрите варианты в плане поездки.",
+        "own": false,
+        "time": "09:18",
+        "sender": "Максим",
+        "contactId": "max",
+        "materialId": "travel-plan"
+      }
+    ],
+    "travel-altai": [
+      {
+        "id": "travel-altai-hello",
+        "text": "Открыли сбор идей для маршрута. Что точно стоит посмотреть?",
+        "own": false,
+        "time": "Вчера",
+        "sender": "Артём",
+        "contactId": "artem"
+      }
+    ],
+    "olga": [
+      {
+        "id": "olga-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "olga-in",
+        "text": "Ресторан забронировала на семь, увидимся!",
+        "own": false,
+        "time": "13:06"
+      }
+    ],
+    "nikita": [
+      {
+        "id": "nikita-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "nikita-in",
+        "text": "Скинул трек, который вчера обсуждали 🎧",
+        "own": false,
+        "time": "12:44"
+      }
+    ],
+    "alisa": [
+      {
+        "id": "alisa-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "alisa-in",
+        "text": "Загрузила записи интервью в папку исследования",
+        "own": false,
+        "time": "11:36"
+      }
+    ],
+    "pavel": [
+      {
+        "id": "pavel-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "pavel-in",
+        "text": "Да, проверю мобильную версию после обеда",
+        "own": false,
+        "time": "11:18"
+      }
+    ],
+    "daria": [
+      {
+        "id": "daria-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "daria-in",
+        "text": "Новый вариант обложки уже в макете",
+        "own": false,
+        "time": "10:42"
+      }
+    ],
+    "roman": [
+      {
+        "id": "roman-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "roman-in",
+        "text": "Встречу перенесли на четверг, подходит?",
+        "own": false,
+        "time": "10:21"
+      }
+    ],
+    "polina": [
+      {
+        "id": "polina-out",
+        "text": "Привет! Как у тебя дела с нашими планами?",
+        "own": true,
+        "time": "09:12"
+      },
+      {
+        "id": "polina-in",
+        "text": "Мне нравится второй вариант. Покажу эскизы вечером ✨",
+        "own": false,
+        "time": "12:03"
+      }
+    ],
+    "creator-sketches": [
+      {
+        "id": "sketch-1",
+        "sender": "Полина",
+        "contactId": "polina",
+        "text": "Собрала три направления для обложки. Какое ближе?",
+        "own": false,
+        "time": "10:05"
+      },
+      {
+        "id": "sketch-2",
+        "sender": "Лина",
+        "text": "Второе! В нём больше воздуха и спокойнее цвет.",
+        "own": true,
+        "time": "10:12"
+      }
+    ]
+  },
+  "settings": {
+    "theme": "dark",
+    "notifications": true,
+    "publicProfile": true,
+    "showCareer": true,
+    "showSpaces": true,
+    "schemaVersion": 4,
+    "activeRole": "personal",
+    "personalScope": "all",
+    "collapsedChatSections": {},
+    "installedExternalAssistants": ["mira"],
+    "assistants": {"installed": [], "connections": []}
+  },
+  "following": [],
+  "bookmarks": [],
+  "collections": [
+    {
+      "id": "travel",
+      "name": "Путешествия",
+      "image": "assets/lake.jpg",
+      "roleId": "personal"
+    },
+    {
+      "id": "books",
+      "name": "Книги",
+      "image": "assets/books.jpg",
+      "roleId": "personal"
+    },
+    {
+      "id": "ideas",
+      "name": "Рабочие идеи",
+      "image": "assets/workspace.jpg",
+      "roleId": "personal"
+    }
+  ],
+  "roles": [
+    {
+      "id": "astra",
+      "label": "Astra Tech",
+      "title": "Ведущий продуктовый дизайнер",
+      "color": "blue",
+      "icon": "briefcase",
+      "profile": {
+        "id": "lina",
+        "name": "Лина Орлова",
+        "username": "lina_orlova",
+        "bio": "Проектирую продукты Astra Tech.\nКоманда, исследования и запуск новой версии.",
+        "about": "Проектирую продукты Astra Tech.\nКоманда, исследования и запуск новой версии.",
+        "city": "Санкт-Петербург",
+        "occupation": "Ведущий продуктовый дизайнер",
+        "interests": "Дизайн, исследования, цифровые продукты",
+        "website": "https://example.com",
+        "avatar": "assets/lina-production-designer.webp",
+        "cover": "assets/cover.jpg",
+        "openToWork": true,
+        "skills": [
+          "Продуктовый дизайн",
+          "Исследования",
+          "Прототипирование"
+        ],
+        "experience": [
+          {
+            "title": "Ведущий продуктовый дизайнер",
+            "company": "Astra Tech",
+            "period": "С 2024 года"
+          }
+        ],
+        "color": "blue",
+        "preferences": {
+          "publicProfile": true,
+          "showCareer": true,
+          "showSpaces": true,
+          "showMainProfile": false
+        }
+      }
+    },
+    {
+      "id": "north",
+      "label": "North Studio",
+      "title": "Дизайн-консультант",
+      "color": "pink",
+      "icon": "briefcase",
+      "profile": {
+        "id": "lina",
+        "name": "Лина Орлова",
+        "username": "lina_orlova",
+        "bio": "Помогаю команде North Studio находить простые решения для сложных задач.",
+        "about": "Помогаю команде North Studio находить простые решения для сложных задач.",
+        "city": "Санкт-Петербург",
+        "occupation": "Дизайн-консультант",
+        "interests": "Дизайн, исследования, цифровые продукты",
+        "website": "https://example.com",
+        "avatar": "assets/avatar-lina.jpg",
+        "cover": "assets/cover.jpg",
+        "openToWork": true,
+        "skills": [
+          "Продуктовый дизайн",
+          "Исследования",
+          "Прототипирование"
+        ],
+        "experience": [
+          {
+            "title": "Дизайн-консультант",
+            "company": "North Studio",
+            "period": "С 2024 года"
+          }
+        ],
+        "color": "pink",
+        "preferences": {
+          "publicProfile": true,
+          "showCareer": true,
+          "showSpaces": true,
+          "showMainProfile": false
+        }
+      }
+    },
+    {
+      "id": "creator",
+      "label": "Творческий",
+      "title": "Автор · дизайн и путешествия",
+      "color": "purple",
+      "icon": "edit",
+      "profile": {
+        "id": "lina",
+        "name": "Лина Орлова",
+        "username": "lina_orlova",
+        "bio": "Делюсь наблюдениями, снимаю маленькие истории и веду «Дизайн и продукты».",
+        "about": "Делюсь наблюдениями, снимаю маленькие истории и веду «Дизайн и продукты».",
+        "city": "Санкт-Петербург",
+        "occupation": "Автор · дизайн и путешествия",
+        "interests": "Дизайн, исследования, цифровые продукты",
+        "website": "https://example.com",
+        "avatar": "assets/lina-book-club.webp",
+        "cover": "assets/cover.jpg",
+        "openToWork": true,
+        "skills": [
+          "Продуктовый дизайн",
+          "Исследования",
+          "Прототипирование"
+        ],
+        "experience": [
+          {
+            "title": "Автор · дизайн и путешествия",
+            "company": "Личный блог",
+            "period": "С 2024 года"
+          }
+        ],
+        "color": "purple",
+        "preferences": {
+          "publicProfile": true,
+          "showCareer": true,
+          "showSpaces": true,
+          "showMainProfile": false
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "artem",
+      "name": "Артём Соколов",
+      "roleId": "personal",
+      "occupation": "UX/UI-дизайнер",
+      "avatar": "assets/avatar-artem.jpg",
+      "status": "онлайн",
+      "color": "purple",
+      "username": "artem_demo",
+      "bio": "UX/UI-дизайнер",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "UX/UI-дизайнер",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": []
+    },
+    {
+      "id": "anna",
+      "name": "Анна Белова",
+      "roleId": "personal",
+      "occupation": "Друзья · Санкт-Петербург",
+      "avatar": "assets/avatar-anna.jpg",
+      "status": "была 5 минут назад",
+      "color": "pink",
+      "username": "anna_demo",
+      "bio": "Друзья · Санкт-Петербург",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": []
+    },
+    {
+      "id": "max",
+      "name": "Максим Волков",
+      "roleId": "personal",
+      "occupation": "Путешествия · фотограф",
+      "avatar": "assets/avatar-max.jpg",
+      "status": "был недавно",
+      "color": "blue",
+      "username": "max_demo",
+      "bio": "Путешествия · фотограф",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Путешествия · фотограф",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": []
+    },
+    {
+      "id": "maria",
+      "name": "Мария Лебедева",
+      "roleId": "personal",
+      "occupation": "Дизайн-сообщество",
+      "avatar": "assets/avatar-maria.jpg",
+      "status": "онлайн",
+      "color": "purple",
+      "username": "maria_demo",
+      "bio": "Дизайн-сообщество",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Дизайн-сообщество",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": []
+    },
+    {
+      "id": "sofia",
+      "name": "София Морозова",
+      "roleId": "astra",
+      "occupation": "Astra Tech · продакт-менеджер",
+      "avatar": "assets/avatar-sofia.jpg",
+      "status": "онлайн",
+      "color": "blue",
+      "username": "sofia_demo",
+      "bio": "Astra Tech · продакт-менеджер",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Astra Tech · продакт-менеджер",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ]
+    },
+    {
+      "id": "danil",
+      "name": "Данил Козлов",
+      "roleId": "astra",
+      "occupation": "Astra Tech · разработчик",
+      "avatar": "assets/avatar-danil.jpg",
+      "status": "был 12 минут назад",
+      "color": "purple",
+      "username": "danil_demo",
+      "bio": "Astra Tech · разработчик",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Astra Tech · разработчик",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ]
+    },
+    {
+      "id": "ivan",
+      "name": "Иван Павлов",
+      "roleId": "north",
+      "occupation": "North Studio · арт-директор",
+      "avatar": "assets/avatar-ivan.jpg",
+      "status": "онлайн",
+      "color": "pink",
+      "username": "ivan_demo",
+      "bio": "North Studio · арт-директор",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "North Studio · арт-директор",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": [
+        "north-team"
+      ]
+    },
+    {
+      "id": "eva",
+      "name": "Ева Смирнова",
+      "roleId": "creator",
+      "occupation": "Редактор · Дизайн и продукты",
+      "avatar": "assets/avatar-eva.jpg",
+      "status": "была недавно",
+      "color": "pink",
+      "username": "eva_demo",
+      "bio": "Редактор · Дизайн и продукты",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Редактор · Дизайн и продукты",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": [
+        "creator-blog"
+      ]
+    },
+    {
+      "id": "kirill",
+      "name": "Кирилл Андреев",
+      "roleId": "creator",
+      "occupation": "Видео и фотография",
+      "avatar": "assets/avatar-kirill.jpg",
+      "status": "был недавно",
+      "color": "blue",
+      "username": "kirill_demo",
+      "bio": "Видео и фотография",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Видео и фотография",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "spaceIds": [
+        "creator-blog"
+      ]
+    },
+    {
+      "id": "olga",
+      "name": "Ольга Миронова",
+      "roleId": "personal",
+      "occupation": "Редактор · книги и кино",
+      "avatar": "assets/avatar-olga.jpg",
+      "status": "была 20 минут назад",
+      "color": "pink",
+      "username": "olga_demo",
+      "bio": "Редактор · книги и кино",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": []
+    },
+    {
+      "id": "nikita",
+      "name": "Никита Зайцев",
+      "roleId": "personal",
+      "occupation": "Друг · музыка и велосипеды",
+      "avatar": "assets/avatar-nikita.jpg",
+      "status": "онлайн",
+      "color": "pink",
+      "username": "nikita_demo",
+      "bio": "Друг · музыка и велосипеды",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": []
+    },
+    {
+      "id": "alisa",
+      "name": "Алиса Ким",
+      "roleId": "astra",
+      "occupation": "Astra Tech · исследователь",
+      "avatar": "assets/avatar-alisa.jpg",
+      "status": "была 8 минут назад",
+      "color": "pink",
+      "username": "alisa_demo",
+      "bio": "Astra Tech · исследователь",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": [
+        "astra-team"
+      ]
+    },
+    {
+      "id": "pavel",
+      "name": "Павел Новиков",
+      "roleId": "astra",
+      "occupation": "Astra Tech · фронтенд",
+      "avatar": "assets/avatar-pavel.jpg",
+      "status": "онлайн",
+      "color": "pink",
+      "username": "pavel_demo",
+      "bio": "Astra Tech · фронтенд",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": [
+        "astra-team"
+      ]
+    },
+    {
+      "id": "daria",
+      "name": "Дарья Соколова",
+      "roleId": "north",
+      "occupation": "North Studio · дизайнер",
+      "avatar": "assets/avatar-daria.jpg",
+      "status": "была недавно",
+      "color": "pink",
+      "username": "daria_demo",
+      "bio": "North Studio · дизайнер",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": [
+        "north-team"
+      ]
+    },
+    {
+      "id": "roman",
+      "name": "Роман Ильин",
+      "roleId": "north",
+      "occupation": "North Studio · стратегия",
+      "avatar": "assets/avatar-roman.jpg",
+      "status": "был 15 минут назад",
+      "color": "pink",
+      "username": "roman_demo",
+      "bio": "North Studio · стратегия",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": [
+        "north-team"
+      ]
+    },
+    {
+      "id": "polina",
+      "name": "Полина Сергеева",
+      "roleId": "creator",
+      "occupation": "Иллюстратор · Творческая мастерская",
+      "avatar": "assets/avatar-polina.jpg",
+      "status": "онлайн",
+      "color": "pink",
+      "username": "polina_demo",
+      "bio": "Иллюстратор · Творческая мастерская",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "interests": "Дизайн, проекты, путешествия",
+      "website": "https://example.com",
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "cover": "assets/cover.jpg",
+      "openToWork": false,
+      "addedIn": 4,
+      "spaceIds": [
+        "creator-studio"
+      ]
+    }
+  ],
+  "chats": [
+    {
+      "id": "artem",
+      "roleId": "personal",
+      "kind": "direct",
+      "spaceId": "",
+      "unread": 3,
+      "order": 120,
+      "muted": false,
+      "pinned": true
+    },
+    {
+      "id": "anna",
+      "roleId": "personal",
+      "kind": "direct",
+      "spaceId": "",
+      "unread": 0,
+      "order": 110,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "sofia",
+      "roleId": "astra",
+      "kind": "direct",
+      "spaceId": "astra-team",
+      "unread": 2,
+      "order": 115,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "astra-product",
+      "roleId": "astra",
+      "kind": "group",
+      "spaceId": "astra-team",
+      "unread": 7,
+      "order": 108,
+      "muted": false,
+      "pinned": true
+    },
+    {
+      "id": "design-general",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "design",
+      "unread": 12,
+      "order": 100,
+      "muted": true,
+      "pinned": false
+    },
+    {
+      "id": "ivan",
+      "roleId": "north",
+      "kind": "direct",
+      "spaceId": "north-team",
+      "unread": 1,
+      "order": 95,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "creator-editorial",
+      "roleId": "creator",
+      "kind": "group",
+      "spaceId": "creator-blog",
+      "unread": 4,
+      "order": 90,
+      "muted": true,
+      "pinned": false
+    },
+    {
+      "id": "travel-planning",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "travel",
+      "unread": 0,
+      "order": 85,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "max",
+      "roleId": "personal",
+      "kind": "direct",
+      "spaceId": "",
+      "unread": 0,
+      "order": 80,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "astra-research",
+      "roleId": "astra",
+      "kind": "group",
+      "spaceId": "astra-team",
+      "unread": 0,
+      "order": 70,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "north-project",
+      "roleId": "north",
+      "kind": "group",
+      "spaceId": "north-team",
+      "unread": 0,
+      "order": 65,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "creator-channel",
+      "roleId": "creator",
+      "kind": "channel",
+      "spaceId": "creator-blog",
+      "unread": 0,
+      "order": 60,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "design-feedback",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "design",
+      "unread": 0,
+      "order": 55,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "travel-places",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "travel",
+      "unread": 0,
+      "order": 50,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "personal-notes",
+      "roleId": "personal",
+      "kind": "saved",
+      "spaceId": "personal",
+      "unread": 0,
+      "order": 40,
+      "muted": false,
+      "pinned": false
+    },
+    {
+      "id": "travel-general",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "travel",
+      "unread": 0,
+      "order": 47
+    },
+    {
+      "id": "travel-logistics",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "travel",
+      "unread": 0,
+      "order": 46
+    },
+    {
+      "id": "travel-altai",
+      "roleId": "personal",
+      "kind": "group",
+      "spaceId": "travel",
+      "unread": 0,
+      "order": 45
+    },
+    {
+      "id": "olga",
+      "roleId": "personal",
+      "kind": "direct",
+      "spaceId": "",
+      "unread": 1,
+      "order": 130,
+      "addedIn": 4
+    },
+    {
+      "id": "nikita",
+      "roleId": "personal",
+      "kind": "direct",
+      "spaceId": "",
+      "unread": 0,
+      "order": 129,
+      "addedIn": 4
+    },
+    {
+      "id": "alisa",
+      "roleId": "astra",
+      "kind": "direct",
+      "spaceId": "astra-team",
+      "unread": 1,
+      "order": 128,
+      "addedIn": 4
+    },
+    {
+      "id": "pavel",
+      "roleId": "astra",
+      "kind": "direct",
+      "spaceId": "astra-team",
+      "unread": 0,
+      "order": 127,
+      "addedIn": 4
+    },
+    {
+      "id": "daria",
+      "roleId": "north",
+      "kind": "direct",
+      "spaceId": "north-team",
+      "unread": 1,
+      "order": 126,
+      "addedIn": 4
+    },
+    {
+      "id": "roman",
+      "roleId": "north",
+      "kind": "direct",
+      "spaceId": "north-team",
+      "unread": 0,
+      "order": 125,
+      "addedIn": 4
+    },
+    {
+      "id": "polina",
+      "roleId": "creator",
+      "kind": "direct",
+      "spaceId": "creator-studio",
+      "unread": 1,
+      "order": 124,
+      "addedIn": 4
+    },
+    {
+      "id": "creator-sketches",
+      "roleId": "creator",
+      "kind": "group",
+      "spaceId": "creator-studio",
+      "unread": 2,
+      "order": 83,
+      "addedIn": 4
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-artem",
+      "contactId": "artem",
+      "roleId": "personal",
+      "image": "assets/lake.jpg",
+      "text": "Утро у воды. Без планов и уведомлений.",
+      "time": "25 минут назад",
+      "seen": false,
+      "spaceId": ""
+    },
+    {
+      "id": "story-anna",
+      "contactId": "anna",
+      "roleId": "personal",
+      "image": "assets/books.jpg",
+      "text": "Идеальная компания на вечер 📖",
+      "time": "1 час назад",
+      "seen": false,
+      "spaceId": ""
+    },
+    {
+      "id": "story-sofia",
+      "contactId": "sofia",
+      "roleId": "astra",
+      "image": "assets/workspace.jpg",
+      "text": "Готовим демо новой версии. Сегодня в 15:00.",
+      "time": "40 минут назад",
+      "seen": false,
+      "spaceId": "astra-team"
+    },
+    {
+      "id": "story-max",
+      "contactId": "max",
+      "roleId": "personal",
+      "image": "assets/forest.jpg",
+      "text": "Кажется, мы нашли маршрут на выходные.",
+      "time": "2 часа назад",
+      "seen": true,
+      "spaceId": ""
+    },
+    {
+      "id": "story-ivan",
+      "contactId": "ivan",
+      "roleId": "north",
+      "image": "assets/workspace.jpg",
+      "text": "Согласовали концепцию. Маленькая победа команды.",
+      "time": "1 час назад",
+      "seen": false,
+      "spaceId": "north-team"
+    },
+    {
+      "id": "story-eva",
+      "contactId": "eva",
+      "roleId": "creator",
+      "image": "assets/cabin.jpg",
+      "text": "Собираем новую историю для канала.",
+      "time": "30 минут назад",
+      "seen": false,
+      "spaceId": "creator-blog"
+    },
+    {
+      "id": "story-maria",
+      "contactId": "maria",
+      "roleId": "personal",
+      "image": "assets/cover.jpg",
+      "text": "Длинная прогулка и ни одного рабочего уведомления ✨",
+      "time": "15 минут назад",
+      "seen": false,
+      "addedIn": 4,
+      "spaceId": ""
+    },
+    {
+      "id": "story-alisa",
+      "contactId": "alisa",
+      "roleId": "astra",
+      "image": "assets/books.jpg",
+      "text": "Читаем результаты исследования. Завтра покажем команде.",
+      "time": "15 минут назад",
+      "seen": false,
+      "addedIn": 4,
+      "spaceId": "astra-team"
+    },
+    {
+      "id": "story-polina",
+      "contactId": "polina",
+      "roleId": "creator",
+      "image": "assets/forest.jpg",
+      "text": "Ищу цвета для новой серии иллюстраций 🌿",
+      "time": "15 минут назад",
+      "seen": false,
+      "addedIn": 4,
+      "spaceId": "creator-studio"
+    }
+  ]
+}

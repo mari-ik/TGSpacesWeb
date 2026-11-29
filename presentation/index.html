@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Spaces Concept</title>
+    <link rel="stylesheet" href="styles.css?v=1" />
+  </head>
+  <body>
+    <main>
+      <div class="page-toolbar">
+        <span class="wordmark">Spaces <span>Concept</span></span>
+        <fieldset class="language-switch">
+          <legend id="language-label" class="visually-hidden">Язык</legend>
+          <label
+            ><input
+              class="visually-hidden"
+              type="radio"
+              name="language"
+              value="ru"
+              checked
+            /><span lang="ru">RU</span></label
+          ><label
+            ><input
+              class="visually-hidden"
+              type="radio"
+              name="language"
+              value="en"
+            /><span lang="en">EN</span></label
+          >
+        </fieldset>
+      </div>
+      <div class="layout">
+        <section class="viewer">
+          <img
+            id="intro-cover"
+            class="intro-cover"
+            alt="Главная страница концепции Telegram"
+            hidden
+          /><video
+            id="player"
+            controls
+            playsinline
+            preload="metadata"
+            aria-label="Демонстрация выбранного сценария"
+          ></video>
+          <div class="controls">
+            <button id="previous" aria-label="Предыдущая запись">←</button
+            ><a class="button" id="download" download>Скачать фрагмент</a
+            ><button id="next" aria-label="Следующая запись">→</button>
+          </div>
+          <nav class="prototype-links" aria-label="Открыть концепцию">
+            <a
+              href="https://t.me/Tgmulty_bot"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Telegram: @Tgmulty_bot ↗</a
+            ><a
+              id="browser-link"
+              href="https://tg.enodia.ru/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Открыть в браузере ↗</a
+            >
+          </nav>
+        </section>
+        <section class="details">
+          <nav
+            class="episodes"
+            id="episodes"
+            aria-label="Записи по порядку"
+          ></nav>
+          <div class="caption" aria-live="polite">
+            <h2 id="title">Загрузка…</h2>
+            <div id="description"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="player.js?v=1"></script>
+  </body>
+</html>

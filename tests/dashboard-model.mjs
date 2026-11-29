@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {overviewPreferences,updateKey} from '../web/dashboard-model.js';
+const choices=[{key:'saved'},{key:'updates'},{key:'chat:a',kind:'chat'},{key:'space:s',kind:'space'},{key:'tool:miniapps:wallet',kind:'tool'}];
+assert.deepEqual(overviewPreferences(choices).shortcuts,['chat:a','saved','updates']);
+assert.deepEqual(overviewPreferences([{key:'chat:group',kind:'chat',chatKind:'group'},{key:'chat:person',kind:'chat',chatKind:'direct'},{key:'saved'},{key:'updates'}]).shortcuts,['chat:person','saved','updates']);
+const saved={shortcuts:['updates','missing','updates','saved'],sections:{recent:false},seenUpdates:['release:1']};
+const before=JSON.stringify(saved);
+assert.deepEqual(overviewPreferences(choices,saved).shortcuts,['updates','saved']);
+assert.equal(overviewPreferences(choices,saved).sections,undefined);
+assert.deepEqual(overviewPreferences(choices,saved).seenUpdates,['release:1']);
+assert.deepEqual(overviewPreferences(choices,{shortcuts:[]}).shortcuts,[]);
+assert.equal(JSON.stringify(saved),before);
+assert.deepEqual(overviewPreferences([]).shortcuts,[]);
+assert.equal(updateKey({id:'a',short:{contentRevision:2}}),'a:2');
+assert.notEqual(updateKey({id:'a',short:{contentRevision:3}}),'a:2');
+console.log('Dashboard model: manual choices, empty selections, legacy preferences kept intact and revision-aware update counts passed.');
+
+const expanded=[...choices,{key:'assistant',kind:'system'},{key:'spaces',kind:'system'}];
+assert.deepEqual(overviewPreferences(expanded).shortcuts,['spaces','chat:a','saved','assistant','updates']);
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:['chat:a','saved','updates']}).shortcuts,['spaces','chat:a','saved','assistant','updates']);
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:['updates','assistant']}).shortcuts,['spaces','updates','assistant']);
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:[]}).shortcuts,['spaces']);
+
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:[],spacesShortcutRevision:1}).shortcuts,[]);
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:['updates','assistant'],spacesShortcutRevision:1}).shortcuts,['updates','assistant']);
+assert.equal(overviewPreferences(expanded,{shortcuts:['updates']}).spacesShortcutRevision,1);
+const oldLayout={shortcuts:['chat:a','saved','updates','space:s'],spacesShortcutRevision:1};
+assert.deepEqual(overviewPreferences(expanded,oldLayout).shortcuts,['assistant','chat:a','saved','updates','space:s']);
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:['chat:a','saved','updates','space:s']}).shortcuts,['spaces','assistant','chat:a','saved','updates','space:s']);
+assert.deepEqual(overviewPreferences(expanded,{...oldLayout,assistantShortcutRevision:1}).shortcuts,oldLayout.shortcuts);
+assert.deepEqual(overviewPreferences(expanded,{shortcuts:[],spacesShortcutRevision:1,assistantShortcutRevision:1}).shortcuts,[]);
+assert.equal(overviewPreferences(expanded,oldLayout).assistantShortcutRevision,1);

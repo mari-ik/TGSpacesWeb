@@ -1,0 +1,22 @@
+name: spaces-concept
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3020:8080"
+    environment:
+      APP_URL: http://127.0.0.1:3020
+      DATA_DIR: /app/data
+      BOT_TOKEN_FILE: /nonexistent
+      BOT_POLLING: "0"
+      COOKIE_SECURE: "0"
+    volumes:
+      - data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  data:

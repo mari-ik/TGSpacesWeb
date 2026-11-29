@@ -1,0 +1,481 @@
+{
+  "_default": {
+    "about": "",
+    "cover": "assets/cover.jpg",
+    "folders": [],
+    "materials": [],
+    "events": [],
+    "polls": [],
+    "posts": [],
+    "pins": {},
+    "gallery": []
+  },
+  "design": {
+    "about": "Центр идей — сообщество дизайнеров и авторов. Обсуждаем проекты, делимся опытом и помогаем идеям стать реальностью.",
+    "cover": "assets/cover.jpg",
+    "folders": [
+      {
+        "id": "general",
+        "name": "Обсуждения",
+        "parentId": "",
+        "chatIds": [
+          "design-general",
+          "design-feedback"
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "id": "design-rules",
+        "title": "Правила хаба",
+        "kind": "document",
+        "content": "Уважаем чужое время и работу.\nОбсуждаем идеи, а не людей.\nДобавляем контекст и благодарим за обратную связь.",
+        "pinned": true
+      },
+      {
+        "id": "design-ideas",
+        "title": "Как предложить идею",
+        "kind": "document",
+        "content": "Опишите проблему, которую хотите решить.\nПокажите пример или первый набросок.\nРасскажите, какая помощь нужна.",
+        "pinned": true
+      },
+      {
+        "id": "design-checklist",
+        "title": "Чек-лист проекта",
+        "kind": "checklist",
+        "content": "",
+        "pinned": true,
+        "items": [
+          {
+            "text": "Сформулировать задачу",
+            "done": false
+          },
+          {
+            "text": "Собрать референсы",
+            "done": false
+          },
+          {
+            "text": "Показать первый прототип",
+            "done": false
+          },
+          {
+            "text": "Обсудить с командой",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "design-demo",
+        "title": "Встреча команды",
+        "date": "2026-11-14T19:00",
+        "location": "Онлайн",
+        "description": "Знакомимся с новыми идеями и собираем команды по направлениям.",
+        "attending": false
+      }
+    ],
+    "polls": [],
+    "posts": [
+      {
+        "id": "design-welcome",
+        "author": "hub:design",
+        "roleId": "personal",
+        "spaceId": "design",
+        "text": "Новый этап развития хаба ✨\nДелимся планами, собираем идеи и формируем команды по направлениям. Предложите свой проект в чате — найдём, с чего начать.",
+        "time": "2 часа назад",
+        "images": [
+          "assets/cover.jpg"
+        ],
+        "likes": 24,
+        "liked": false,
+        "comments": [],
+        "views": "128"
+      }
+    ],
+    "pins": {},
+    "gallery": [
+      "assets/cover.jpg",
+      "assets/workspace.jpg",
+      "assets/forest.jpg"
+    ],
+    "announcementId": "design-welcome"
+  },
+  "travel": {
+    "about": "Клуб для тех, кто любит открывать новые места. Здесь собираем маршруты, планируем поездки и делимся впечатлениями.",
+    "cover": "assets/cover.jpg",
+    "folders": [
+      {
+        "id": "general",
+        "name": "Общие",
+        "parentId": "",
+        "chatIds": [
+          "travel-general",
+          "travel-places"
+        ]
+      },
+      {
+        "id": "team",
+        "name": "Команда",
+        "parentId": "",
+        "private": true,
+        "chatIds": []
+      },
+      {
+        "id": "organization",
+        "name": "Организация",
+        "parentId": "team",
+        "chatIds": [
+          "travel-planning",
+          "travel-logistics"
+        ]
+      },
+      {
+        "id": "trips",
+        "name": "Поездки",
+        "parentId": "",
+        "chatIds": [
+          "travel-altai"
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "id": "travel-plan",
+        "title": "План поездки на Алтай",
+        "kind": "document",
+        "content": "Маршрут: Горно-Алтайск → Чемал → долина Чулышмана.\nДень 1 — знакомство и заселение.\nДень 2 — прогулка и обсуждение маршрута.\nДень 3 — выезд к озеру.\nДаты и транспорт согласовываем в комнате «Планирование».",
+        "pinned": true
+      },
+      {
+        "id": "travel-kit",
+        "title": "Подготовка к поездке",
+        "kind": "checklist",
+        "content": "",
+        "pinned": true,
+        "items": [
+          {
+            "text": "Проверить документы",
+            "done": false
+          },
+          {
+            "text": "Забронировать билеты",
+            "done": false
+          },
+          {
+            "text": "Подготовить обувь и дождевик",
+            "done": false
+          },
+          {
+            "text": "Зарядить камеру",
+            "done": false
+          },
+          {
+            "text": "Сохранить карту офлайн",
+            "done": false
+          }
+        ]
+      },
+      {
+        "id": "travel-rules",
+        "title": "Правила клуба",
+        "kind": "document",
+        "content": "Берегите природу и друг друга.\nПеред поездкой согласуйте маршрут и контакты организатора.\nСообщайте об изменениях планов заранее.",
+        "pinned": true
+      }
+    ],
+    "events": [
+      {
+        "id": "travel-meeting",
+        "title": "Планируем следующий маршрут",
+        "date": "2026-11-15T18:30",
+        "location": "Онлайн",
+        "description": "Обсудим поездку на Алтай: даты, транспорт и активности.",
+        "attending": false
+      }
+    ],
+    "polls": [],
+    "posts": [
+      {
+        "id": "travel-welcome",
+        "author": "hub:travel",
+        "roleId": "personal",
+        "spaceId": "travel",
+        "text": "В эти выходные — небольшой поход. Кто с нами? Обсудим маршрут и подготовку в комнате «Планирование».",
+        "time": "2 часа назад",
+        "images": [
+          "assets/cover.jpg"
+        ],
+        "likes": 24,
+        "liked": false,
+        "comments": [],
+        "views": "128"
+      }
+    ],
+    "pins": {
+      "travel-planning": {
+        "text": "Обновили план поездки. Проверьте даты, маршрут и активности.",
+        "materialId": "travel-plan"
+      }
+    },
+    "gallery": [
+      "assets/lake.jpg",
+      "assets/cabin.jpg",
+      "assets/forest.jpg"
+    ],
+    "announcementId": "travel-welcome"
+  },
+  "personal": {
+    "about": "Место для разговоров, совместных проектов и полезных материалов.",
+    "cover": "assets/cover.jpg",
+    "folders": [
+      {
+        "id": "general",
+        "name": "Общие",
+        "parentId": "",
+        "chatIds": [
+          "personal-notes"
+        ]
+      }
+    ],
+    "materials": [],
+    "events": [],
+    "polls": [],
+    "posts": [],
+    "pins": {},
+    "gallery": []
+  },
+  "astra-team": {
+    "about": "Работаем над продуктом Astra. Обсуждения, встречи, решения и материалы команды — в одном хабе.",
+    "cover": "assets/workspace.jpg",
+    "folders": [
+      {
+        "id": "general",
+        "name": "Общие",
+        "parentId": "",
+        "chatIds": [
+          "astra-product",
+          "astra-research"
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "id": "astra-team-brief",
+        "title": "Гайд по пространству",
+        "kind": "document",
+        "content": "Задачи обсуждаем в комнатах.\nВажные решения сохраняем в материалах.\nПубликации и встречи доступны из обзора.",
+        "pinned": true
+      },
+      {
+        "id": "astra-team-checklist",
+        "title": "Подготовка к встрече",
+        "kind": "checklist",
+        "content": "",
+        "pinned": true,
+        "items": [
+          {
+            "text": "Собрать вопросы",
+            "done": false
+          },
+          {
+            "text": "Обновить материалы",
+            "done": false
+          },
+          {
+            "text": "Подготовить следующий шаг",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "astra-team-meeting",
+        "title": "Встреча команды",
+        "date": "2026-11-14T15:00",
+        "location": "Онлайн",
+        "description": "Обсудим текущую работу и договоримся о следующих шагах.",
+        "attending": false
+      }
+    ],
+    "polls": [],
+    "posts": [
+      {
+        "id": "astra-team-welcome",
+        "author": "hub:astra-team",
+        "roleId": "astra",
+        "spaceId": "astra-team",
+        "text": "Собираем планы на следующую неделю. Обсудим приоритеты, поделимся результатами и договоримся о следующих шагах.",
+        "time": "2 часа назад",
+        "images": [
+          "assets/workspace.jpg"
+        ],
+        "likes": 24,
+        "liked": false,
+        "comments": [],
+        "views": "128"
+      }
+    ],
+    "pins": {},
+    "gallery": [
+      "assets/workspace.jpg"
+    ],
+    "announcementId": "astra-team-welcome"
+  },
+  "north-team": {
+    "about": "Развиваем проекты North Studio. Обсуждения, встречи, решения и материалы команды — в одном хабе.",
+    "cover": "assets/workspace.jpg",
+    "folders": [
+      {
+        "id": "general",
+        "name": "Общие",
+        "parentId": "",
+        "chatIds": [
+          "north-project"
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "id": "north-team-brief",
+        "title": "Гайд по пространству",
+        "kind": "document",
+        "content": "Задачи обсуждаем в комнатах.\nВажные решения сохраняем в материалах.\nПубликации и встречи доступны из обзора.",
+        "pinned": true
+      },
+      {
+        "id": "north-team-checklist",
+        "title": "Подготовка к встрече",
+        "kind": "checklist",
+        "content": "",
+        "pinned": true,
+        "items": [
+          {
+            "text": "Собрать вопросы",
+            "done": false
+          },
+          {
+            "text": "Обновить материалы",
+            "done": false
+          },
+          {
+            "text": "Подготовить следующий шаг",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "north-team-meeting",
+        "title": "Встреча команды",
+        "date": "2026-11-14T15:00",
+        "location": "Онлайн",
+        "description": "Обсудим текущую работу и договоримся о следующих шагах.",
+        "attending": false
+      }
+    ],
+    "polls": [],
+    "posts": [
+      {
+        "id": "north-team-welcome",
+        "author": "hub:north-team",
+        "roleId": "north",
+        "spaceId": "north-team",
+        "text": "Собираем планы на следующую неделю. Обсудим приоритеты, поделимся результатами и договоримся о следующих шагах.",
+        "time": "2 часа назад",
+        "images": [
+          "assets/workspace.jpg"
+        ],
+        "likes": 24,
+        "liked": false,
+        "comments": [],
+        "views": "128"
+      }
+    ],
+    "pins": {},
+    "gallery": [
+      "assets/workspace.jpg"
+    ],
+    "announcementId": "north-team-welcome"
+  },
+  "creator-blog": {
+    "about": "Готовим новый выпуск. Обсуждения, встречи, решения и материалы команды — в одном хабе.",
+    "cover": "assets/workspace.jpg",
+    "folders": [
+      {
+        "id": "general",
+        "name": "Общие",
+        "parentId": "",
+        "chatIds": [
+          "creator-editorial",
+          "creator-channel"
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "id": "creator-blog-brief",
+        "title": "Гайд по пространству",
+        "kind": "document",
+        "content": "Задачи обсуждаем в комнатах.\nВажные решения сохраняем в материалах.\nПубликации и встречи доступны из обзора.",
+        "pinned": true
+      },
+      {
+        "id": "creator-blog-checklist",
+        "title": "Подготовка к встрече",
+        "kind": "checklist",
+        "content": "",
+        "pinned": true,
+        "items": [
+          {
+            "text": "Собрать вопросы",
+            "done": false
+          },
+          {
+            "text": "Обновить материалы",
+            "done": false
+          },
+          {
+            "text": "Подготовить следующий шаг",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "creator-blog-meeting",
+        "title": "Встреча команды",
+        "date": "2026-11-14T15:00",
+        "location": "Онлайн",
+        "description": "Обсудим текущую работу и договоримся о следующих шагах.",
+        "attending": false
+      }
+    ],
+    "polls": [],
+    "posts": [
+      {
+        "id": "creator-blog-welcome",
+        "author": "hub:creator-blog",
+        "roleId": "creator",
+        "spaceId": "creator-blog",
+        "text": "Собираем планы на следующую неделю. Обсудим приоритеты, поделимся результатами и договоримся о следующих шагах.",
+        "time": "2 часа назад",
+        "images": [
+          "assets/workspace.jpg"
+        ],
+        "likes": 24,
+        "liked": false,
+        "comments": [],
+        "views": "128"
+      }
+    ],
+    "pins": {},
+    "gallery": [
+      "assets/workspace.jpg"
+    ],
+    "announcementId": "creator-blog-welcome"
+  }
+}

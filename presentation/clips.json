@@ -1,0 +1,346 @@
+[
+  {
+    "id": "about",
+    "type": "intro",
+    "title": "О концепции",
+    "description": "Telegram местами похож на кроличью нору: крутых возможностей полно, но как о них узнать и где потом найти? Мне захотелось собрать их в одну понятную картину. Эти идеи давно хотелось собрать в работающий прототип. Вот и собрала.\n\nОтправной точкой стало задание про ноды, в котором разрешалось пересмотреть всю концепцию приложения. Я восприняла это буквально и пошла дальше одной сущности: от главной и личного профиля до пространств и инструментов вокруг них. Новых заклинаний здесь немного: в основном это мой взгляд на то, как связать уже знакомые возможности.\n\nВремя я потратила прежде всего на UX: что человек видит, куда попадает и понимает ли, зачем ему это нужно. Текущий UI не везде повторён в точности, особенно в настройках и контекстных окнах; готовые UI-киты я тоже не брала. За визуальные вольности грешна, прошу не бить. Это прототип для обсуждения пользовательских сценариев, до готового к внедрению решения ему ещё далеко.",
+    "translations": {
+      "en": {
+        "title": "About the concept",
+        "description": "Telegram can feel like a rabbit hole: plenty of great features, but how do you discover them, and where do you find them again? I wanted to bring them together in a way that makes sense. I'd wanted to turn these ideas into a working prototype for a while. So I did.\n\nThe starting point was the design brief for Nodes, which allowed the entire app concept to be reconsidered. I took that literally and went beyond a single feature: from the home screen and personal profile to spaces and the tools around them. There aren't many new spells here. It's mostly my take on how to connect familiar features.\n\nI spent most of the time on UX: what people see, where they end up and whether they understand why they might need it. I haven't reproduced the current UI exactly everywhere, especially in settings and contextual menus, and I didn't use ready-made UI kits either. Guilty of taking a few visual liberties. Please go easy on me. This is a prototype for discussing user flows; it's still a long way from something ready to ship."
+      }
+    },
+    "media": {
+      "ru": {
+        "poster": "01-home-ru.jpg"
+      },
+      "en": {
+        "poster": "01-home-en.jpg"
+      }
+    }
+  },
+  {
+    "id": "01-home",
+    "title": "Главная и быстрый доступ",
+    "description": "Главная здесь объединяет два сценария. Пользователь настраивает быстрый доступ к тому, чем пользуется каждый день. А Telegram получает место, где можно показать свою экосистему целиком: кошелёк, Cocoon, блокчейн-инструменты и другие возможности, связанные между собой.\n\nГипотеза в том, что привычные действия будут регулярно возвращать человека на эту страницу. Рядом с нужными ему инструментами он будет замечать и то, что ещё может пригодиться: сервисы Telegram и расширения других разработчиков из маркета. Так быстрый доступ помогает знакомиться с возможностями всей платформы.",
+    "translations": {
+      "en": {
+        "title": "Home and quick access",
+        "description": "The home screen brings two things together. Users customize quick access to the tools they use every day. Telegram gets a place to show its ecosystem as a whole: the wallet, Cocoon, blockchain tools and other connected services.\n\nThe hypothesis is that everyday actions will keep bringing people back to this page. Alongside their usual tools, they'll notice other things they might find useful: Telegram services and extensions from other developers in the marketplace. Quick access becomes a way to discover what the rest of the platform offers."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "01-home-ru.mp4",
+        "poster": "01-home-ru.jpg",
+        "duration": 26.1,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "01-home-en.mp4",
+        "poster": "01-home-en.jpg",
+        "duration": 16.97,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "02-assistant",
+    "title": "Ассистент и подключение модели",
+    "description": "В гонке AI-инструментов место в интерфейсе тоже имеет значение. Если Telegram делает ставку на ассистентов, им нужен заметный вход в приложение. Поэтому здесь они появляются уже на главной и в общем каталоге инструментов.\n\nЧеловек, которому привычны API-ключи и настройка моделей, скорее соберёт себе ассистента сам. А что предложить тому, кто просто хочет начать пользоваться? Моя гипотеза: Telegram мог бы стать посредником, предложить выбор моделей и тарифов с оплатой в Stars. Для пользователя это подключение внутри знакомого приложения, для Telegram потенциальный источник дохода. В прототипе показаны оба пути: через Telegram и со своим подключением.",
+    "translations": {
+      "en": {
+        "title": "Assistants and model setup",
+        "description": "In the race for AI tools, placement in the interface matters too. If Telegram is investing in assistants, people need a visible way to reach them. That's why they appear on the home screen and in the shared tool catalog here.\n\nSomeone comfortable with API keys and model setup will probably build their own assistant. What about someone who just wants to start using one? The hypothesis: Telegram could act as an intermediary, offering a choice of models and plans paid for in Stars. Users get set up inside an app they know, and Telegram gets a potential source of revenue. The prototype shows both paths: connecting through Telegram or using your own setup."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "02-assistant-ru.mp4",
+        "poster": "02-assistant-ru.jpg",
+        "duration": 15.53,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "02-assistant-en.mp4",
+        "poster": "02-assistant-en.jpg",
+        "duration": 13.77,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "03-cocoon",
+    "title": "Cocoon: GPU и кошелёк",
+    "description": "Идея главной в том, чтобы показать инструменты как части одной экосистемы. Финансовые и инфраструктурные возможности собраны рядом: кошелёк, вычисления, выплаты.\n\nЕсли Cocoon входит в эту экосистему, почему бы не дать ему такую же понятную точку входа? Подключение GPU и просмотр выплат здесь условные: это набросок того, как мог бы выглядеть доступ к сервису из Telegram.",
+    "translations": {
+      "en": {
+        "title": "Cocoon: GPUs and the wallet",
+        "description": "The idea behind the home screen is to present the tools as parts of one ecosystem. Financial and infrastructure services sit together: the wallet, computing and payouts.\n\nIf Cocoon is part of that ecosystem, why not give it an equally clear entry point? GPU setup and payouts are illustrative here: a sketch of how access to the service could look inside Telegram."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "03-cocoon-ru.mp4",
+        "poster": "03-cocoon-ru.jpg",
+        "duration": 15.17,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "03-cocoon-en.mp4",
+        "poster": "03-cocoon-en.jpg",
+        "duration": 12.23,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "04-profile",
+    "title": "Профиль, стена и сохранённое",
+    "description": "Личный профиль здесь становится выражением цифровой идентичности: со своей лентой, визуальным оформлением, сведениями о себе и подарками, к которым ещё вернёмся. Мне хотелось собрать всё своё в понятное личное пространство: публикации, сохранённое, ссылки на сообщества.\n\nПо моим наблюдениям, даже ссылками на LinkedIn или резюме на hh.ru часто обмениваются в Telegram. Рабочий контакт уже здесь, разговор тоже. Если для знакомства достаточно пары строк о должности, опыте и навыках, почему бы не поделиться ими прямо в профиле? Карьера здесь продолжает ту же идею: дать человеку нужный контекст внутри Telegram. Всё по плану: из этих коварных сетей можно уже и не выходить.\n\nЧерез знакомство со своим пространством проще перейти к публичному. Сначала человек видит, как эти элементы складываются в его профиле, а затем узнаёт ту же структуру у сообщества, команды или бренда. Так личный профиль становится отправной точкой для знакомства с пространствами, о которых поговорим дальше.\n\nP. S. Стена, разумеется, логичная часть этой инфраструктуры. Никаких незакрытых гештальтов миллениалов.",
+    "translations": {
+      "en": {
+        "title": "Profile, wall and Saved Messages",
+        "description": "The personal profile becomes an expression of digital identity here: your own feed, visual style, information about yourself and gifts, which we'll come back to. I wanted to bring everything of my own into a clear personal space: posts, saved items and links to communities.\n\nFrom what I've seen, even LinkedIn links and resumes on hh.ru often get exchanged through Telegram. The work contact is already here, and so is the conversation. If a couple of lines about your role, experience and skills are enough for an introduction, why not share them right in your profile? The career section follows the same idea: give people the context they need inside Telegram. All according to plan: one less reason to escape its cunning web.\n\nGetting to know your own space makes it easier to move on to a public one. First, you see how these elements fit together in your profile. Then you recognize the same structure in a community, team or brand. The personal profile becomes a starting point for understanding spaces, which we'll explore later.\n\nP.S. The wall is, of course, a logical part of this infrastructure. No unresolved millennial nostalgia whatsoever."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "04-profile-ru.mp4",
+        "poster": "04-profile-ru.jpg",
+        "duration": 17.67,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "04-profile-en.mp4",
+        "poster": "04-profile-en.jpg",
+        "duration": 13.8,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "06-subprofiles",
+    "title": "Субпрофили и приватность",
+    "description": "Субпрофили уже были частью исходного дизайн-задания. Здесь моя интерпретация того, как они могли бы работать внутри переосмысленного личного профиля.\n\nДнём художник-постановщик, вечером участница книжного клуба. У каждой роли свои сведения и настройки доступа, а аккаунт один. Можно отдельно решить, кто видит субпрофиль и раскрывается ли из него связь с основным. Так рабочее знакомство не требует сразу открывать всю личную жизнь.\n\nУведомления тоже можно разделить: в пару кликов отключить рабочий профиль после работы, оставив личное общение включённым. Или отключить уведомления сразу у всего приложения через «Не беспокоить» в нижнем меню.",
+    "translations": {
+      "en": {
+        "title": "Subprofiles and privacy",
+        "description": "Subprofiles were already part of the original design brief. This is my interpretation of how they could work within a rethought personal profile.\n\nA production designer by day, a book club member by night. Each role has its own details and access settings, all within one account. You can decide who sees a subprofile and whether it reveals a link to the main profile. A work introduction doesn't have to open up your entire personal life.\n\nNotifications can be managed separately too: mute your work profile in a couple of taps after work while keeping personal notifications on. Or mute the whole app through Do Not Disturb in the bottom navigation menu."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "06-subprofiles-ru.mp4",
+        "poster": "06-subprofiles-ru.jpg",
+        "duration": 31.8,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "06-subprofiles-en.mp4",
+        "poster": "06-subprofiles-en.jpg",
+        "duration": 25.13,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "06b-profile-filters",
+    "title": "Чаты и контакты по профилям",
+    "description": "Разделение ролей должно помогать и после знакомства. Если сейчас я общаюсь по работе, мне нужны соответствующие разговоры и контакты, а не вперемешку с книжным клубом.\n\nЗдесь выбор профиля фильтрует чаты, а в контактах можно выбрать тот же контекст. Профиль становится способом организовать общение, сохраняя возможность вернуться к общему списку.",
+    "translations": {
+      "en": {
+        "title": "Chats and contacts by profile",
+        "description": "Separate roles should keep helping after the introduction. If I'm talking about work right now, I need the relevant conversations and contacts, without the book club mixed in.\n\nChoosing a profile filters chats here, and you can choose the same context in contacts. The profile becomes a way to organize communication, while keeping the option to return to the full list."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "06b-profile-filters-ru.mp4",
+        "poster": "06b-profile-filters-ru.jpg",
+        "duration": 12.8,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "06b-profile-filters-en.mp4",
+        "poster": "06b-profile-filters-en.jpg",
+        "duration": 11.43,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "05-space",
+    "title": "Пространство и видимость чатов",
+    "description": "Это мой взгляд на оформление нод из исходного задания и сообществ: как дать общему пространству такую же узнаваемую идентичность, какую получил личный профиль. У бренда, команды или книжного клуба тоже появляется своё лицо.\n\nРазговоры, публикации и материалы складываются в представительство, по которому можно понять, чем здесь живут. Настройки доступа определяют, что видно участникам, а настройки видимости чатов позволяют решить, какие разговоры пространства попадут в личный список переписок.",
+    "translations": {
+      "en": {
+        "title": "Spaces and chat visibility",
+        "description": "This is my take on the Nodes from the original brief and on communities: giving a shared space the same recognizable identity as a personal profile. A brand, team or book club gets a face of its own too.\n\nConversations, posts and materials form a shared home that shows what goes on there. Access settings determine what members can see, while chat visibility settings let people choose which conversations from the space appear in their personal chat list."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "05-space-ru.mp4",
+        "poster": "05-space-ru.jpg",
+        "duration": 24.53,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "05-space-en.mp4",
+        "poster": "05-space-en.jpg",
+        "duration": 16.73,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "11-space-assistants",
+    "title": "Ассистент в пространстве и личном профиле",
+    "description": "Здесь я искала место для ассистента внутри общей концепции: рядом с человеком или материалами пространства, с которыми он помогает работать. Кнопка доступна сразу, без поиска по вложенным меню.\n\nНабор способов связи зависит от пространства: ассистент, администратор, оба варианта или вообще ни одного. Тот же принцип работает в личном профиле: если человек подключил ассистента, посетитель сразу видит возможность к нему обратиться.",
+    "translations": {
+      "en": {
+        "title": "Assistants in spaces and profiles",
+        "description": "Here I looked for a place for assistants within the overall concept: alongside the person or space materials they help with. The button is immediately available, without digging through nested menus.\n\nContact options depend on the space: an assistant, an administrator, both or neither. The same principle applies to personal profiles: if someone has connected an assistant, visitors can immediately see how to reach it."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "11-space-assistants-ru.mp4",
+        "poster": "11-space-assistants-ru.jpg",
+        "duration": 19.43,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "11-space-assistants-en.mp4",
+        "poster": "11-space-assistants-en.jpg",
+        "duration": 17.8,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "09-personal-gifts",
+    "title": "Подарки в профиле, чатах и контактах",
+    "description": "Подарок может рассказывать о человеке ещё до открытия его профиля: что ему нравится, чем он дорожит, к чему чувствует причастность. Поэтому здесь он заметен и в чатах, и в контактах.\n\nВ своей коллекции можно выбрать, где его показывать: на витрине, у аватарки или рядом с именем. Это позволяет носить любимый подарок с собой по приложению, даже если в саму коллекцию редко кто заглядывает.",
+    "translations": {
+      "en": {
+        "title": "Gifts in profiles, chats and contacts",
+        "description": "A gift can tell you something about a person before you even open their profile: what they like, what they value and what they feel part of. That's why it's visible in chats and contacts here too.\n\nIn your collection, you can choose where to show it: on the profile showcase, by your avatar or next to your name. Your favorite gift goes with you around the app, even if people rarely open the collection itself."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "09-personal-gifts-ru.mp4",
+        "poster": "09-personal-gifts-ru.jpg",
+        "duration": 20.13,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "09-personal-gifts-en.mp4",
+        "poster": "09-personal-gifts-en.jpg",
+        "duration": 18.67,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "10-brand-gifts",
+    "title": "Коллекция бренда и покупка подарка",
+    "description": "Что, если авторы (крупные бренды, писатели, медийные лица) смогут получить или купить право выпускать свои лимитированные коллекции NFT-подарков после отбора Telegram? Авторы сами предлагают коллекции, платформа согласовывает качество и тираж, пользователи выбирают, чьи работы собирать.\n\nЭто цифровой мерч любимых авторов: персонаж книги, символ клуба, узнаваемый образ музыканта. Если ради причастности к любимому бренду покупают даже случайную футболку с его надписью, что будет с коллекцией, которую создал сам автор? Здесь у тебя один из 300 экземпляров или вообще один из десяти, со своим номером. Можно разместить его в личном пространстве, носить у аватарки, подарить другу или передать другому коллекционеру.\n\nЧерез такие коллекции авторы смогут переносить в Telegram свои художественные миры, образы и культурные отсылки. Ограниченный выпуск и отбор задают отношение к работе ещё до её появления: коллекцию нужно продумать, представить и заинтересовать ею людей. А пользователи собирают то, с чем хотят себя связывать, и показывают свой выбор другим. Что, если вокруг этих выпусков вырастет целая культура цифрового искусства, со своими авторами, поклонниками и коллекционерами?\n\nУ автора появляется доход и возможность расширять своё присутствие: его подарок виден в профилях, чатах и контактах. У пользователя своя коллекция и способ показать причастность. У Telegram площадка для авторских выпусков и доход от размещения или комиссии с продаж. Мир, дружба, жвачка. И искусство на стенах, в том числе аккаунтов.",
+    "translations": {
+      "en": {
+        "title": "Brand collections and gift purchases",
+        "description": "What if creators (major brands, writers and public figures) could gain or purchase the right to release limited NFT gift collections, subject to Telegram's approval? Creators propose collections, the platform approves the quality and edition size, and users choose whose work to collect.\n\nIt's digital merch from your favorite creators: a book character, a club emblem, a musician's recognizable image. If people will buy a random T-shirt with a brand's name just to feel part of it, what happens with a collection made by the creator themselves? Here, you own one of 300 pieces, or perhaps one of just ten, with its own number. You can display it in your personal space, wear it by your avatar, give it to a friend or pass it on to another collector.\n\nThrough these collections, creators could bring their artistic worlds, imagery and cultural references into Telegram. A limited run and a selection process shape how a work is approached before it's even released: the collection has to be thought through, presented and made appealing to people. Users collect what they want to identify with and show that choice to others. What if a whole culture of digital art grows around these releases, with its own creators, fans and collectors?\n\nCreators earn income and expand their presence: their gifts appear in profiles, chats and contacts. Users get a collection of their own and a way to show they belong. Telegram gets a platform for creator releases and income from placement fees or sales commissions. Peace, friendship and chewing gum. And art on walls, profile walls included."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "10-brand-gifts-ru.mp4",
+        "poster": "10-brand-gifts-ru.jpg",
+        "duration": 14.1,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "10-brand-gifts-en.mp4",
+        "poster": "10-brand-gifts-en.jpg",
+        "duration": 11.23,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "07-saved",
+    "title": "Избранное: быстро сохранить и найти",
+    "description": "«Сложно найти, легко потерять». Это про избранное в Telegram.\n\nДавайте уже дадим возможность сохранять в избранное одним кликом, без пересылки. И добавим списки, чтобы проще раскладывать сохранённое и потом находить нужное.",
+    "translations": {
+      "en": {
+        "title": "Saved Messages: save it, find it",
+        "description": "\"Hard to find, easy to lose.\" That's Saved Messages in Telegram.\n\nLet's finally make it possible to save something in one click, without forwarding. And add lists, so it's easier to organize what you've saved and find what you need later."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "07-saved-ru.mp4",
+        "poster": "07-saved-ru.jpg",
+        "duration": 15.73,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "07-saved-en.mp4",
+        "poster": "07-saved-en.jpg",
+        "duration": 11.1,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  },
+  {
+    "id": "08-live",
+    "title": "Live: форматы чтения и обсуждение",
+    "description": "Гипотеза: текст может затягивать в ленту так же, как короткие видео. Если предложить авторам готовые шаблоны слайдов, подборок, опросов и двух взглядов на одну тему, интересную публикацию будет проще оформить. Здесь несколько примеров того, как можно подавать текст, чтобы его хотелось дочитать, пролистать дальше или обсудить. Автору такой выбор помогает решить, чего он ждёт от публикации: объяснить сложное, собрать мнения или начать разговор.\n\nНа опросы у меня отдельная ставка. Что, если заметный формат в ленте позволит Telegram стать площадкой для масштабной обратной связи между людьми, компаниями и общественными проектами? Пространство сможет собирать сотни тысяч ответов, сравнивать варианты, обсуждать результаты и возвращаться к вопросам со временем. Для бренда или исследовательской команды это повод регулярно работать с аудиторией прямо здесь: от выбора дизайна до изучения отношения к важной теме.\n\nВ этом сценарии публикация, голосование и обсуждение связаны между собой. Человек может выбрать позицию, объяснить её в комментариях и продолжить разговор в чате. Так у пространства появляется возможность не только рассказывать о себе, но и вести постоянный диалог с большой аудиторией, а у Telegram ещё одна причина, по которой этот диалог будут вести именно здесь.",
+    "translations": {
+      "en": {
+        "title": "Live: reading formats and discussion",
+        "description": "The hypothesis: text can pull you into a feed just as much as short videos. Give creators ready-made templates for slides, collections, polls and two views on a topic, and an engaging post becomes easier to put together. Here are a few examples of how text can be presented so people want to finish reading, swipe on or discuss it. These options help authors decide what they want a post to do: explain something complex, gather opinions or start a conversation.\n\nPolls are a particular bet here. What if a prominent format in the feed allowed Telegram to become a platform for feedback at scale between people, companies and public-interest projects? A space could gather hundreds of thousands of responses, compare options, discuss results and revisit questions over time. For a brand or research team, it's a reason to work with an audience regularly, right here: from choosing a design to exploring attitudes toward an important issue.\n\nIn this scenario, posting, voting and discussion are connected. People can choose a position, explain it in the comments and continue the conversation in a chat. A space gets a way to keep talking with a large audience as well as publishing about itself, and Telegram gets another reason for that conversation to happen here."
+      }
+    },
+    "media": {
+      "ru": {
+        "file": "08-live-ru.mp4",
+        "poster": "08-live-ru.jpg",
+        "duration": 14.4,
+        "width": 1236,
+        "height": 2472
+      },
+      "en": {
+        "file": "08-live-en.mp4",
+        "poster": "08-live-en.jpg",
+        "duration": 9.03,
+        "width": 1236,
+        "height": 2472
+      }
+    }
+  }
+]

@@ -1,0 +1,91 @@
+import assert from 'node:assert/strict';
+import {profileAccess,canViewProfile,mainProfileLinkVisible,identityDescription,receivedPresentation,presentedContact} from '../web/profile-model.js';
+
+const contexts=['personal','work','books'];
+assert.deepEqual(profileAccess(),{audience:'everyone',contextIds:['personal']});
+assert.deepEqual(profileAccess({publicProfile:false}),{audience:'nobody',contextIds:['personal']});
+assert.equal(profileAccess({publicProfile:false,profileAccess:{audience:'everyone'}}).audience,'everyone');
+assert.equal(profileAccess({profileAccess:{audience:'unknown'}}).audience,'everyone');
+assert.deepEqual(profileAccess({profileAccess:{audience:'contacts',contextIds:['work','missing','work','books']}},contexts),{audience:'contacts',contextIds:['work','books']});
+assert.deepEqual(profileAccess({profileAccess:{audience:'contacts',contextIds:[]}},contexts).contextIds,[]);
+
+const workOnly={profileAccess:{audience:'contacts',contextIds:['work']}};
+const colleague={id:'anna',saved:true,contextIds:['books','work']};
+assert(canViewProfile({},null,contexts));
+assert(!canViewProfile({publicProfile:false},colleague,contexts));
+assert(!canViewProfile(workOnly,null,contexts));
+assert(canViewProfile(workOnly,colleague,contexts));
+assert(canViewProfile(workOnly,{roleId:'work'},contexts));
+assert(!canViewProfile(workOnly,{...colleague,saved:false},contexts));
+assert(!canViewProfile(workOnly,{contextIds:['books'],roleId:'work'},contexts));
+assert(!canViewProfile(workOnly,{contextIds:[],roleId:'work'},contexts));
+assert(!canViewProfile(workOnly,colleague,['personal','books']));
+assert(canViewProfile({profileAccess:{audience:'contacts'}},{id:'friend'},contexts));
+assert(!canViewProfile({profileAccess:{audience:'contacts',contextIds:[]}},{id:'friend'},contexts));
+
+const main={profileAccess:{audience:'contacts',contextIds:['personal']}};
+const sub={showMainProfile:true,profileAccess:{audience:'everyone',contextIds:['work']}};
+const before=JSON.stringify({main,sub,colleague});
+assert(canViewProfile(sub,colleague,contexts));
+assert(!canViewProfile(main,colleague,contexts));
+assert(!mainProfileLinkVisible(sub,main,colleague,contexts));
+assert(mainProfileLinkVisible(sub,main,{contextIds:['personal','work']},contexts));
+assert(!mainProfileLinkVisible(sub,{profileAccess:{audience:'nobody'}},colleague,contexts));
+assert(!mainProfileLinkVisible({showMainProfile:false},{},colleague,contexts));
+assert(!mainProfileLinkVisible({}, {},colleague,contexts));
+assert(!mainProfileLinkVisible(sub,main,{contextIds:['personal'],saved:false},contexts));
+assert.equal(JSON.stringify({main,sub,colleague}),before);
+const normalized=profileAccess(main,contexts);
+normalized.contextIds.push('work');
+assert.deepEqual(main.profileAccess.contextIds,['personal']);
+
+assert.equal(identityDescription({occupation:'  Художник   по костюмам ',bio:'Другой статус'}),'Художник по костюмам');
+assert.equal(identityDescription({occupation:' ',bio:' Первая строка\nВторая строка'}),'Первая строка');
+assert.equal(identityDescription(null,'Основной профиль'),'Основной профиль');
+assert.equal(identityDescription({spaceIds:['one','two']},'Субпрофиль'),'Субпрофиль');
+
+const ordinary={id:'anna',name:'Анна',occupation:'Редактор',contextIds:['work'],roleId:'work'};
+assert.deepEqual(receivedPresentation(ordinary),{kind:'main',name:'Анна',occupation:'Редактор',ref:'anna'});
+assert.deepEqual(receivedPresentation({...ordinary,profileRef:'sub:books'}),{kind:'subprofile',name:'Анна',occupation:'Редактор',ref:'sub:books'});
+assert.deepEqual(receivedPresentation({...ordinary,presentation:{kind:'subprofile',name:'Аня',occupation:'Книжный клуб',ref:'sub:reader'}}),{kind:'subprofile',name:'Аня',occupation:'Книжный клуб',ref:'sub:reader'});
+assert.deepEqual(receivedPresentation({...ordinary,presentation:'subprofile',profileRef:'sub:work'}),{kind:'subprofile',name:'Анна',occupation:'Редактор',ref:'sub:work'});
+assert.deepEqual(receivedPresentation(null),{kind:'main',name:'',occupation:'',ref:''});
+assert.deepEqual(receivedPresentation({...ordinary,contextIds:['books']}),receivedPresentation(ordinary));
+assert.equal(ordinary.contextIds[0],'work');
+
+const privateFields={username:'anna-personal',about:'Личная информация',bio:'Личный статус',city:'Москва',website:'https://personal.example',interests:'Книги',interestTags:['books'],experience:[{title:'Редактор'}],skills:['Редактура'],spaceIds:['private-club'],memberships:[{spaceId:'private-club'}],privacy:{publicProfile:true}};
+const shared={...ordinary,...privateFields,avatar:'personal.jpg',presentation:{id:'other-id',ref:'sub:reader',kind:'subprofile',name:'Аня',occupation:'Книжный клуб',avatar:'reader.jpg'}};
+const sharedBefore=JSON.stringify(shared),display=presentedContact(shared);
+assert.equal(display.id,'anna');
+assert.equal(display.name,'Аня');
+assert.equal(display.occupation,'Книжный клуб');
+assert.equal(display.avatar,'reader.jpg');
+assert.equal(display.kind,'subprofile');
+assert.equal(display.presentationRef,'sub:reader');
+for(const key of Object.keys(privateFields))assert.equal(Object.hasOwn(display,key),false,key+' must not leak from the main profile');
+assert.equal(Object.hasOwn(display,'contextIds'),false);
+assert.equal(JSON.stringify(shared),sharedBefore);
+
+const incomplete=presentedContact({...shared,presentation:{kind:'subprofile'}});
+assert.equal(incomplete.name,'Субпрофиль');
+assert.equal(incomplete.occupation,'');
+assert.equal(incomplete.avatar,'');
+assert.equal(Object.hasOwn(incomplete,'username'),false);
+const refOnly=presentedContact({...ordinary,...privateFields,profileRef:'sub:reader'});
+assert.equal(refOnly.kind,'subprofile');
+assert.equal(refOnly.name,'Субпрофиль');
+assert.equal(Object.hasOwn(refOnly,'bio'),false);
+const explicit=presentedContact({...shared,presentation:{...shared.presentation,bio:'Статус субпрофиля',website:'https://reader.example',skills:[],privacy:{showSpaces:false}}});
+assert.equal(explicit.bio,'Статус субпрофиля');
+assert.equal(explicit.website,'https://reader.example');
+assert.deepEqual(explicit.skills,[]);
+assert.deepEqual(explicit.privacy,{showSpaces:false});
+assert.equal(presentedContact(ordinary),ordinary);
+assert.equal(presentedContact(null),null);
+const mainPresentation=presentedContact({...ordinary,...privateFields,avatar:'main.jpg',presentation:{kind:'main',name:' Анна Петрова ',avatar:'new-main.jpg'}});
+assert.equal(mainPresentation.name,'Анна Петрова');
+assert.equal(mainPresentation.occupation,'Редактор');
+assert.equal(mainPresentation.avatar,'new-main.jpg');
+assert.equal(mainPresentation.username,'anna-personal');
+
+console.log('Profile model: independent visibility, contact contexts, main-profile access and presentation isolation passed.');
